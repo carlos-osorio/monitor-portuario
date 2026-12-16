@@ -1,0 +1,174 @@
+{
+  "semana_analizada": "2026-12-06",
+  "excepcion_festiva": false,
+  "puertos": {
+    "Barranquilla": {
+      "import_semana": 60098,
+      "baseline": 120536,
+      "cusum": -2.45,
+      "preliminar": {
+        "semana": "2026-12-06",
+        "z": -0.75,
+        "choque_caida": false,
+        "episodio": {
+          "estado": "normal"
+        }
+      },
+      "firme": {
+        "semana": "2026-11-29",
+        "z": 1.92,
+        "choque_caida": false,
+        "episodio": {
+          "estado": "normal"
+        }
+      },
+      "alerta_piso": false,
+      "nota_subida": false,
+      "export_semana": 13347,
+      "export_baseline": 48378,
+      "export_z": -1.02,
+      "export_choque_caida": false,
+      "export_alerta_piso": false,
+      "export_nota_subida": false,
+      "export_episodio": {
+        "estado": "normal"
+      }
+    },
+    "Buenaventura": {
+      "import_semana": 170747,
+      "baseline": 225049,
+      "cusum": -1.74,
+      "preliminar": {
+        "semana": "2026-12-06",
+        "z": -0.92,
+        "choque_caida": false,
+        "episodio": {
+          "estado": "normal"
+        }
+      },
+      "firme": {
+        "semana": "2026-11-29",
+        "z": -0.58,
+        "choque_caida": false,
+        "episodio": {
+          "estado": "normal"
+        }
+      },
+      "alerta_piso": false,
+      "nota_subida": false,
+      "export_semana": 30597,
+      "export_baseline": 25366,
+      "export_z": 0.27,
+      "export_choque_caida": false,
+      "export_alerta_piso": false,
+      "export_nota_subida": false,
+      "export_episodio": {
+        "estado": "normal"
+      }
+    },
+    "Cartagena": {
+      "import_semana": 261469,
+      "baseline": 313514,
+      "cusum": -2.04,
+      "preliminar": {
+        "semana": "2026-12-06",
+        "z": -0.7,
+        "choque_caida": false,
+        "episodio": {
+          "estado": "normal"
+        }
+      },
+      "firme": {
+        "semana": "2026-11-29",
+        "z": 0.05,
+        "choque_caida": false,
+        "episodio": {
+          "estado": "normal"
+        }
+      },
+      "alerta_piso": false,
+      "nota_subida": false,
+      "export_semana": 313063,
+      "export_baseline": 268822,
+      "export_z": 0.66,
+      "export_choque_caida": false,
+      "export_alerta_piso": false,
+      "export_nota_subida": false,
+      "export_episodio": {
+        "estado": "normal"
+      }
+    },
+    "Santa Marta": {
+      "import_semana": 50800,
+      "baseline": 56684,
+      "cusum": -0.82,
+      "preliminar": {
+        "semana": "2026-12-06",
+        "z": -0.15,
+        "choque_caida": false,
+        "episodio": {
+          "estado": "normal"
+        }
+      },
+      "firme": {
+        "semana": "2026-11-29",
+        "z": -1.46,
+        "choque_caida": false,
+        "episodio": {
+          "estado": "normal"
+        }
+      },
+      "alerta_piso": false,
+      "nota_subida": false,
+      "export_semana": 36825,
+      "export_baseline": 12962,
+      "export_z": 2.94,
+      "export_choque_caida": false,
+      "export_alerta_piso": false,
+      "export_nota_subida": false,
+      "export_episodio": {
+        "estado": "normal"
+      }
+    }
+  },
+  "sombra": {
+    "Barranquilla": {
+      "pronostico": [
+        107260,
+        107260,
+        107260,
+        107260
+      ]
+    },
+    "Buenaventura": {
+      "pronostico": [
+        225049,
+        225049,
+        225049,
+        225049
+      ]
+    },
+    "Cartagena": {
+      "pronostico": [
+        272882,
+        272882,
+        272882,
+        272882
+      ]
+    },
+    "Santa Marta": {
+      "pronostico": [
+        56684,
+        56684,
+        56684,
+        56684
+      ]
+    }
+  },
+  "sombra_error_mape_pct": {
+    "Barranquilla": 100.6,
+    "Buenaventura": 31.8,
+    "Cartagena": 20.2,
+    "Santa Marta": 11.6
+  }
+}
